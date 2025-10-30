@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To Ameenerh, With Love</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive;
+      background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+      color: black;
+      text-align: center;
+      padding: 2rem;
+/*       overflow-x: hidden;
+      overflow-y: hidden; */
+    }
+   b {
+      font-size: 80px; 
+      display: block;
+   }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 5px #ff007f;
+    }
+
+    .message-box {
+      width: 90%;
+      max-width: 600px;
+      margin: auto;
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 1rem 2rem;
+      font-size: 2rem;
+      border: 3px solid #fff;
+      box-shadow: 0 0 15px rgba(255,255,255,0.5);
+      white-space: pre-wrap;
+      color: #fff;
+    }
+
+    button {
+      margin-top: 1.5rem;
+      padding: 0.8rem 2rem;
+      font-size: 1.2rem;
+      background: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      background: #ff1493;
+      transform: scale(1.05);
+    }
+
+    .decorations {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      transform: rotate(45deg);
+      animation: float 8s infinite ease-in;
+      opacity: 0.8;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      border-radius: 50%;
+    }
+
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: -10px;
+      top: 0;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(45deg);
+      }
+      100% {
+        transform: translateY(-120vh) rotate(45deg);
+      }
+    }
+
+    .reply-box {
+      margin-top: 2rem;
+      display: none;
+    }
+
+    textarea {
+      width: 90%;
+      max-width: 600px;
+      height: 120px;
+      padding: 1rem;
+      border-radius: 10px;
+      border: 2px solid #fff;
+      font-size: 1rem;
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      resize: none;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    #xuhraReply {
+      margin-top: 1rem;
+      font-weight: bold;
+      color: #fff;
+    }
+  .pulse {
+    animation-name: pulse;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite;
+  }
+/*   @keyframes pulse {
+     from{font-size:40px;}
+     to{font-size:70px;}    
+  } */
+  </style>
+  <link rel="favicon" href="heart.png">
+</head>
+<body>
+
+  <h1>Dear Ameenerh, 
+  <div class="pulse">
+    💖
+  </div></h1>
+  
+  <div class="message-box" id="messageBox">
+Hi Ameenerh,
+
+I don’t know how to say this perfectly, but I just want to be real with you.
+I’ve been thinking about you a lot. You make my world feel brighter and softer.
+
+I admire the way you smile, the way you talk, and the way you just make everything around you feel alive.
+
+I want to tell you something special from my heart:
+    <b>I like you, deeply.</b> And I hope I’m not too late to say that.
+
+I’m not asking you to feel the same, but if you do, please say something.
+Even just a <b>Hi</b> from you would mean the world to me.
+
+I promise to always be honest, kind, and someone you can trust.
+
+Waiting for your reply <b>@bappherh_jr on IG.</b> 
+– Bappherh JR
+  </div>
+  
+   <button onclick="showReply()">Say Hi to Bappherh JR</button>
+  
+  <div class="reply-box" id="replyBox">
+    <!-- <p>Dear Ameenerh,  your reply 💬 have been sent to Bappherh JR</p>
+    <textarea id="replyText" placeholder="Type your reply to Bappherh..."></textarea>
+    <br> -->
+    <a href="https://wa.me/+2348037310604?text=Hi%20there!%20I%20think%20I%20have%20fealings%20for%20you.%20%E2%9D%A4" target="_blank">
+    <button onclick="showReply()">Send Reply</button>
+    </a>
+   
+    <p id="xuhraReply"></p>
+  </div>
+    <!-- <iframe src="love.html" frameborder="0"></iframe> -->
+  <footer>
+    Made with 💕 by Bappherh JR
+  </footer>
+
+  <div class="decorations" id="decorations"></div>
+
+  <script>
+    console.log(encodeURI("Hi there! I think I have fealings for you. ❤"))
+    function showReply() {
+      document.getElementById("replyBox").style.display = "block";
+    }
+
+    function sendReply() {
+      const text = document.getElementById("replyText").value.trim();
+      if (!text) return alert("Please write a reply first 🌸");
+
+      // Optionally, push to Firebase here
+      //document.getElementById("xuhraReply").innerText = `Ameenerh says: "${text}" 💌`;
+      
+document.getElementById("xuhraReply").innerText = 'Reply sent to Bappherh JR'
+      document.getElementById("replyText").value = "";
+    }
+
+    // Decorations
+    function createHearts() {
+      const container = document.getElementById('decorations');
+      for (let i = 0; i < 30; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.top = Math.random() * 100 + 'vh';
+        heart.style.animationDelay = Math.random() * 5 + 's';
+        heart.style.background = `hsl(${Math.random() * 360}, 100%, 80%)`;
+        container.appendChild(heart);
+      }
+    }
+
+    createHearts();
+    function del() {
+      let p = document.querySelector('pulse');
+      setTimeout(3000, p.innerHTML = '')
+    }
+  </script>
+</body>
+</html>
